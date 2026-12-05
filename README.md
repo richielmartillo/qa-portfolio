@@ -53,14 +53,14 @@ Investigar o comportamento da aplicação sob diferentes perfis de carga.
 - **Tecnologias:** k6, JavaScript.
 - **Código:** [modulo-22-k6-performance-tests](https://github.com/richielmartillo/modulo-22-k6-performance-tests).
 
-### Performance — BlazeDemo · Jornada de reserva
+### Consultas com MongoDB e SQLite e Automação com Cypress
 
-Simular a jornada de reserva de voo com dados parametrizados.
+Projeto prático da EBAC que reúne consultas em MongoDB sobre dados de estudantes e professores, consultas SQL com SQLite e testes automatizados com Cypress para validar interações em uma interface web.
 
-- **Tipo:** Carga · fluxo transacional.
-- **Cenários:** Origem e destino via CSV; seleção de voo, compra e confirmação da operação.
-- **Tecnologias:** JMeter, CSV.
-- **Código:** [jmeter-ebac](https://github.com/richielmartillo/jmeter-ebac).
+- **Tipo:** Consultas NoSQL e SQL · automação web.
+- **Cenários:** Consultas sobre estudantes e professores; carregar dados, executar consultas, limpar resultados e validar elementos da interface com Cypress.
+- **Tecnologias:** MongoDB, SQLite, SQL, Cypress.
+- **Código:** [mongodb-json](https://github.com/richielmartillo/mongodb-json).
 
 ### Integração contínua — Da execução à evidência
 
