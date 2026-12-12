@@ -71,12 +71,9 @@ Integrar testes de interface à execução automatizada e à análise de evidên
 - **Tecnologias:** Jenkins, Cypress, Allure, Cypress Cloud.
 - **Código:** [hub-de-leitura-ui-cypress-allure](https://github.com/richielmartillo/hub-de-leitura-ui-cypress-allure).
 
-## Práticas complementares
+## Projetos de desenvolvimento complementares
 
-- [cypressAvancado](https://github.com/richielmartillo/cypressAvancado): repositório complementar de automação.
-- [testes-unitarios-jest](https://github.com/richielmartillo/testes-unitarios-jest): repositório complementar de testes unitários.
-
-Os desafios e estudos complementares exercitam raciocínio de testes, organização, tomada de decisão, automação e priorização por risco. Não são apresentados como experiência profissional contratada.
+O [Portal de Projetos Complementares](https://richielmartillo.github.io/projeto-complementar/) reúne demonstrações de programação, lógica, desenvolvimento web, APIs e banco de dados. Esses projetos ampliam a compreensão da construção de software e complementam a atuação em QA; os projetos de qualidade continuam em destaque neste portfólio.
 
 ### Linguagens utilizadas
 

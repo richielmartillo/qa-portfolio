@@ -492,7 +492,6 @@ button {
 .skill,
 .learn-module,
 .example-box,
-.other-projects,
 .contact-box {
   background: rgba(16, 22, 30, 0.88);
   border: 1px solid rgba(255,255,255,0.07);
@@ -600,28 +599,37 @@ button {
   gap: 0.75rem 1.25rem;
 }
 
-.other-projects {
-  margin-top: 1.5rem;
-  padding: 1.2rem 1.4rem;
-}
-
-.other-projects summary {
-  cursor: pointer;
-  font-weight: 700;
-  color: var(--text);
-}
-
-.other-projects p {
-  color: var(--muted);
-  margin: 0.75rem 0 0;
-}
-
-.other-projects a {
-  color: var(--green);
-}
-
 .skills-grid {
   grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.development-callout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 1.5rem;
+  margin-top: 1.5rem;
+  padding: 1.6rem;
+  background: linear-gradient(135deg, rgba(0,255,136,0.07), rgba(16,22,30,0.94) 48%);
+  border: 1px solid rgba(0,255,136,0.22);
+  border-radius: 20px;
+  box-shadow: var(--shadow);
+}
+
+.development-callout .eyebrow {
+  margin-bottom: 0.55rem;
+}
+
+.development-callout h3 {
+  margin: 0;
+  font-size: clamp(1.3rem, 2.4vw, 1.8rem);
+  line-height: 1.15;
+}
+
+.development-callout > div > p:last-child {
+  max-width: 68ch;
+  margin: 0.65rem 0 0;
+  color: var(--muted);
 }
 
 .skill {
@@ -952,7 +960,8 @@ button {
   .projects-grid,
   .skills-grid,
   .module-grid,
-  .experience-grid {
+  .experience-grid,
+  .development-callout {
     grid-template-columns: 1fr;
   }
 
