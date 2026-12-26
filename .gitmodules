@@ -1,0 +1,3 @@
+[submodule "qa-digital-cv"]
+	path = qa-digital-cv
+	url = https://github.com/richielmartillo/qa-digital-cv.git
