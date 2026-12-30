@@ -172,9 +172,9 @@ Projetos desenvolvidos durante a formação em Engenharia de Qualidade de Softwa
 ## Integração com o currículo digital
 
 - O menu contém **Currículo Digital**, com ícone SVG decorativo, e a apresentação contém **Ver currículo**, reutilizando os estilos existentes.
-- Ambos apontam para `qa-digital-cv/` e abrem na mesma aba, dentro do portfólio.
-- O currículo é incluído como submódulo Git público, com conteúdo e PDF em português. O GitHub Pages inclui seus arquivos na publicação.
+- Ambos apontam para o endereço oficial `https://richielmartillo.github.io/qa-digital-cv/` e abrem na mesma aba. O destino é o mesmo no menu desktop/mobile e com JavaScript desativado.
+- O submódulo Git público continua preservado, mas os links de navegação não dependem de sua cópia interna. A rota `/qa-portfolio/qa-digital-cv/` pode publicar uma versão antiga, independente do site oficial, e não deve ser usada como destino do currículo.
 - Para clonar com o currículo: `git clone --recurse-submodules https://github.com/richielmartillo/qa-portfolio.git`. Em uma cópia existente: `git submodule update --init --recursive`.
 - Para atualizar a partir desta pasta, edite `qa-digital-cv`, faça commit e push nesse repositório e depois registre a nova versão no portfólio com `git add qa-digital-cv`, commit e push. O portfólio publica a versão registrada nesse commit.
 - O menu recolhido oculta seus links também da navegação por teclado. Escape fecha o menu e devolve o foco ao botão. O menu passa a ser recolhível até 1100px para acomodar o novo item em tablets.
-- Verificação local: sintaxe JavaScript, eventos do menu com DOM simulado, Escape, retorno de foco e preservação de todos os links anteriores. Validação visual em navegador e disponibilidade dos sites publicados ainda precisam ser confirmadas.
+- A publicação antiga do portfólio foi verificada por HTTP: os dois links relativos chegam à cópia interna, cujo download permanece fixo em português. O site oficial inclui o gerenciador de downloads PT/ES/EN. Não houve redirecionamento HTTP; o cache público anuncia `max-age=600`. Após publicar a correção, uma cópia antiga do HTML pode permanecer em cache por até 10 minutos conforme esse cabeçalho.
